@@ -81,6 +81,14 @@ watchlist:
   - {name: 대덕전자, yahoo: 353200.KS, code: "353200", group: 반도체후공정, kind: stock}
   - {name: 해성디에스, yahoo: 195870.KS, code: "195870", group: 반도체후공정, kind: stock}
   - {name: 티엘비, yahoo: 356860.KQ, code: "356860", group: 반도체후공정, kind: stock}
+  # 전선 — 관찰 전용 (signals tickers에 넣지 않음). 2026-12-01 추가
+  - {name: LS, yahoo: 006260.KS, code: "006260", group: 전선, kind: stock}
+  - {name: 대한전선, yahoo: 001440.KS, code: "001440", group: 전선, kind: stock}
+  - {name: 가온전선, yahoo: 000500.KS, code: "000500", group: 전선, kind: stock}
+  - {name: LS에코에너지, yahoo: 229640.KS, code: "229640", group: 전선, kind: stock}
+  - {name: 일진전기, yahoo: 103590.KS, code: "103590", group: 전선, kind: stock}
+  - {name: 대원전선, yahoo: 006340.KS, code: "006340", group: 전선, kind: stock}
+  - {name: LS마린솔루션, yahoo: 060370.KQ, code: "060370", group: 전선, kind: stock}
 
 # 배당/커버드콜 ETF 비교 (센트빈 기능): 총수익률 = 가격변동(NAV) + 분배금
 income_etfs: [KODEX 200, SCHD]
