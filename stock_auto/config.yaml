@@ -24,6 +24,63 @@ watchlist:
   - {name: 리노공업,   yahoo: 058470.KQ, code: "058470", group: 반도체, kind: stock}
   - {name: KODEX 200,  yahoo: 069500.KS, code: "069500", group: ETF,    kind: etf}
   - {name: SCHD,       yahoo: SCHD,      group: 미국배당ETF, kind: etf, us: true}
+  # 반도체 협력사 — 관찰 전용 (signals tickers에 넣지 않음 → 모의 주문 대상 아님). 2026-12-01 추가
+  # 반도체장비
+  - {name: 원익IPS, yahoo: 240810.KQ, code: "240810", group: 반도체장비, kind: stock}
+  - {name: 주성엔지니어링, yahoo: 036930.KQ, code: "036930", group: 반도체장비, kind: stock}
+  - {name: 피에스케이, yahoo: 319660.KQ, code: "319660", group: 반도체장비, kind: stock}
+  - {name: 이오테크닉스, yahoo: 039030.KQ, code: "039030", group: 반도체장비, kind: stock}
+  - {name: 유진테크, yahoo: 084370.KQ, code: "084370", group: 반도체장비, kind: stock}
+  - {name: 테스, yahoo: 095610.KQ, code: "095610", group: 반도체장비, kind: stock}
+  - {name: 케이씨텍, yahoo: 281820.KS, code: "281820", group: 반도체장비, kind: stock}
+  - {name: 피에스케이홀딩스, yahoo: 031980.KQ, code: "031980", group: 반도체장비, kind: stock}
+  - {name: 에이피티씨, yahoo: 089970.KQ, code: "089970", group: 반도체장비, kind: stock}
+  - {name: 제우스, yahoo: 079370.KQ, code: "079370", group: 반도체장비, kind: stock}
+  - {name: 에스티아이, yahoo: 039440.KQ, code: "039440", group: 반도체장비, kind: stock}
+  - {name: 유니셈, yahoo: 036200.KQ, code: "036200", group: 반도체장비, kind: stock}
+  - {name: 지에스티, yahoo: 083450.KQ, code: "083450", group: 반도체장비, kind: stock}
+  - {name: 엘오티베큠, yahoo: 083310.KQ, code: "083310", group: 반도체장비, kind: stock}
+  - {name: 오로스테크놀로지, yahoo: 322310.KQ, code: "322310", group: 반도체장비, kind: stock}
+  - {name: 넥스틴, yahoo: 348210.KQ, code: "348210", group: 반도체장비, kind: stock}
+  - {name: 파크시스템스, yahoo: 140860.KQ, code: "140860", group: 반도체장비, kind: stock}
+  - {name: 한양이엔지, yahoo: 045100.KQ, code: "045100", group: 반도체장비, kind: stock}
+  - {name: 신성이엔지, yahoo: 011930.KS, code: "011930", group: 반도체장비, kind: stock}
+  # 반도체소재부품
+  - {name: 솔브레인, yahoo: 357780.KQ, code: "357780", group: 반도체소재부품, kind: stock}
+  - {name: 동진쎄미켐, yahoo: 005290.KQ, code: "005290", group: 반도체소재부품, kind: stock}
+  - {name: 한솔케미칼, yahoo: 014680.KS, code: "014680", group: 반도체소재부품, kind: stock}
+  - {name: 이엔에프테크놀로지, yahoo: 102710.KQ, code: "102710", group: 반도체소재부품, kind: stock}
+  - {name: 디엔에프, yahoo: 092070.KQ, code: "092070", group: 반도체소재부품, kind: stock}
+  - {name: 에스앤에스텍, yahoo: 101490.KQ, code: "101490", group: 반도체소재부품, kind: stock}
+  - {name: 원익머트리얼즈, yahoo: 104830.KQ, code: "104830", group: 반도체소재부품, kind: stock}
+  - {name: 후성, yahoo: 093370.KS, code: "093370", group: 반도체소재부품, kind: stock}
+  - {name: 엠케이전자, yahoo: 033160.KQ, code: "033160", group: 반도체소재부품, kind: stock}
+  - {name: 티씨케이, yahoo: 064760.KQ, code: "064760", group: 반도체소재부품, kind: stock}
+  - {name: 하나머티리얼즈, yahoo: 166090.KQ, code: "166090", group: 반도체소재부품, kind: stock}
+  - {name: 원익QnC, yahoo: 074600.KQ, code: "074600", group: 반도체소재부품, kind: stock}
+  - {name: 코미코, yahoo: 183300.KQ, code: "183300", group: 반도체소재부품, kind: stock}
+  - {name: 월덱스, yahoo: 101160.KQ, code: "101160", group: 반도체소재부품, kind: stock}
+  - {name: 비씨엔씨, yahoo: 146320.KQ, code: "146320", group: 반도체소재부품, kind: stock}
+  - {name: 미코, yahoo: 059090.KQ, code: "059090", group: 반도체소재부품, kind: stock}
+  - {name: 에프에스티, yahoo: 036810.KQ, code: "036810", group: 반도체소재부품, kind: stock}
+  # 반도체후공정
+  - {name: 하나마이크론, yahoo: 067310.KQ, code: "067310", group: 반도체후공정, kind: stock}
+  - {name: 테크윙, yahoo: 089030.KQ, code: "089030", group: 반도체후공정, kind: stock}
+  - {name: 디아이, yahoo: 003160.KS, code: "003160", group: 반도체후공정, kind: stock}
+  - {name: 와이씨, yahoo: 232140.KQ, code: "232140", group: 반도체후공정, kind: stock}
+  - {name: 티에스이, yahoo: 131290.KQ, code: "131290", group: 반도체후공정, kind: stock}
+  - {name: 두산테스나, yahoo: 131970.KQ, code: "131970", group: 반도체후공정, kind: stock}
+  - {name: ISC, yahoo: 095340.KQ, code: "095340", group: 반도체후공정, kind: stock}
+  - {name: 엑시콘, yahoo: 092870.KQ, code: "092870", group: 반도체후공정, kind: stock}
+  - {name: 마이크로투나노, yahoo: 424980.KQ, code: "424980", group: 반도체후공정, kind: stock}
+  - {name: 오킨스전자, yahoo: 080580.KQ, code: "080580", group: 반도체후공정, kind: stock}
+  - {name: 제너셈, yahoo: 217190.KQ, code: "217190", group: 반도체후공정, kind: stock}
+  - {name: 인텍플러스, yahoo: 064290.KQ, code: "064290", group: 반도체후공정, kind: stock}
+  - {name: 큐알티, yahoo: 405100.KQ, code: "405100", group: 반도체후공정, kind: stock}
+  - {name: 심텍, yahoo: 222800.KQ, code: "222800", group: 반도체후공정, kind: stock}
+  - {name: 대덕전자, yahoo: 353200.KS, code: "353200", group: 반도체후공정, kind: stock}
+  - {name: 해성디에스, yahoo: 195870.KS, code: "195870", group: 반도체후공정, kind: stock}
+  - {name: 티엘비, yahoo: 356860.KQ, code: "356860", group: 반도체후공정, kind: stock}
 
 # 배당/커버드콜 ETF 비교 (센트빈 기능): 총수익률 = 가격변동(NAV) + 분배금
 income_etfs: [KODEX 200, SCHD]
