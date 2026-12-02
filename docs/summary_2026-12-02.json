@@ -1,0 +1,545 @@
+{
+  "as_of": "2026-12-02",
+  "checklist": [
+    {
+      "name": "SCHD",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "유니셈",
+      "met": 3,
+      "evaluable": 3
+    },
+    {
+      "name": "이엔에프테크놀로지",
+      "met": 3,
+      "evaluable": 3
+    },
+    {
+      "name": "에프에스티",
+      "met": 2,
+      "evaluable": 2
+    },
+    {
+      "name": "케이씨텍",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "에스티아이",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "지에스티",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "원익머트리얼즈",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "월덱스",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "와이씨",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "큐알티",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "해성디에스",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "티엘비",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "가온전선",
+      "met": 2,
+      "evaluable": 3
+    },
+    {
+      "name": "제우스",
+      "met": 1,
+      "evaluable": 2
+    },
+    {
+      "name": "엘오티베큠",
+      "met": 1,
+      "evaluable": 2
+    },
+    {
+      "name": "오로스테크놀로지",
+      "met": 1,
+      "evaluable": 2
+    },
+    {
+      "name": "인텍플러스",
+      "met": 1,
+      "evaluable": 2
+    },
+    {
+      "name": "심텍",
+      "met": 1,
+      "evaluable": 2
+    },
+    {
+      "name": "DB하이텍",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "한미반도체",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "피에스케이홀딩스",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "한양이엔지",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "한솔케미칼",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "원익QnC",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "미코",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "테크윙",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "엑시콘",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "LS",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "일진전기",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "LS마린솔루션",
+      "met": 1,
+      "evaluable": 3
+    },
+    {
+      "name": "삼성전자",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "SK하이닉스",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "리노공업",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "KODEX 200",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "원익IPS",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "주성엔지니어링",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "피에스케이",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "이오테크닉스",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "유진테크",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "테스",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "에이피티씨",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "넥스틴",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "파크시스템스",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "신성이엔지",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "솔브레인",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "동진쎄미켐",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "디엔에프",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "에스앤에스텍",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "후성",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "엠케이전자",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "티씨케이",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "하나머티리얼즈",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "코미코",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "비씨엔씨",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "하나마이크론",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "디아이",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "티에스이",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "두산테스나",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "ISC",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "마이크로투나노",
+      "met": 0,
+      "evaluable": 2
+    },
+    {
+      "name": "오킨스전자",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "제너셈",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "대덕전자",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "대한전선",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "LS에코에너지",
+      "met": 0,
+      "evaluable": 3
+    },
+    {
+      "name": "대원전선",
+      "met": 0,
+      "evaluable": 3
+    }
+  ],
+  "gap_alerts": [],
+  "broker": {
+    "total": 10000000.0,
+    "capital": 10000000
+  },
+  "paper_events": [
+    "SK하이닉스(단기추세) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정",
+    "KODEX 200(단기추세) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정"
+  ],
+  "signals": [
+    {
+      "strategy": "추세추종(예시)",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "추세추종(예시)",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "추세추종(예시)",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "DB하이텍",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "리노공업",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "SK하이닉스",
+      "state": "매수 조건 충족"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "KODEX 200",
+      "state": "매수 조건 충족"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "DB하이텍",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "리노공업",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "SK하이닉스",
+      "state": "매도 조건 충족"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "DB하이텍",
+      "state": "매도 조건 충족"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "리노공업",
+      "state": "매도 조건 충족"
+    }
+  ],
+  "flow_states": {
+    "삼성전자": "중립",
+    "SK하이닉스": "이탈",
+    "DB하이텍": "이탈",
+    "한미반도체": "매집",
+    "리노공업": "중립",
+    "KODEX 200": "중립",
+    "원익IPS": "중립",
+    "주성엔지니어링": "중립",
+    "피에스케이": "중립",
+    "이오테크닉스": "이탈",
+    "유진테크": "이탈",
+    "테스": "중립",
+    "케이씨텍": "매집",
+    "피에스케이홀딩스": "이탈",
+    "에이피티씨": "이탈",
+    "제우스": "중립",
+    "에스티아이": "이탈",
+    "유니셈": "매집",
+    "지에스티": "매집",
+    "엘오티베큠": "중립",
+    "오로스테크놀로지": "매집",
+    "넥스틴": "이탈",
+    "파크시스템스": "이탈",
+    "한양이엔지": "이탈",
+    "신성이엔지": "이탈",
+    "솔브레인": "중립",
+    "동진쎄미켐": "중립",
+    "한솔케미칼": "중립",
+    "이엔에프테크놀로지": "매집",
+    "디엔에프": "이탈",
+    "에스앤에스텍": "중립",
+    "원익머트리얼즈": "이탈",
+    "후성": "이탈",
+    "엠케이전자": "이탈",
+    "티씨케이": "중립",
+    "하나머티리얼즈": "이탈",
+    "원익QnC": "중립",
+    "코미코": "중립",
+    "월덱스": "매집",
+    "비씨엔씨": "이탈",
+    "미코": "중립",
+    "에프에스티": "매집",
+    "하나마이크론": "이탈",
+    "테크윙": "매집",
+    "디아이": "중립",
+    "와이씨": "매집",
+    "티에스이": "이탈",
+    "두산테스나": "중립",
+    "ISC": "중립",
+    "엑시콘": "중립",
+    "마이크로투나노": "이탈",
+    "오킨스전자": "이탈",
+    "제너셈": "이탈",
+    "인텍플러스": "중립",
+    "큐알티": "매집",
+    "심텍": "이탈",
+    "대덕전자": "중립",
+    "해성디에스": "매집",
+    "티엘비": "매집",
+    "LS": "이탈",
+    "대한전선": "이탈",
+    "가온전선": "매집",
+    "LS에코에너지": "이탈",
+    "일진전기": "매집",
+    "대원전선": "이탈",
+    "LS마린솔루션": "매집"
+  },
+  "errors": []
+}
