@@ -19,3 +19,14 @@ for n,(y,c) in T.items():
     p=(c60/60-c20/20)/(1/20-1/60)
     print(f"NEED|{n}|내일 종가가 {p:.0f} 넘으면 20>60 (현재 {cl.iloc[-1]:.0f})")
     print(f"MIN60|{n}|60일 최고 {cl.iloc[-60:].max():.0f} 최저 {cl.iloc[-60:].min():.0f} 20일전 {cl.iloc[-21]:.0f} 60일전 {cl.iloc[-61]:.0f}")
+print("---SIM")
+for n,(y,c) in T.items():
+    cl = yf.Ticker(y).history(start="2025-12-01", end="2026-12-05", auto_adjust=False)["Close"].reset_index(drop=True)
+    out=[]
+    for g in [0.0, 0.10, 0.20]:
+        s=list(cl); p=s[-1]*(1+g); k=None
+        for d in range(1,121):
+            s.append(p); a=pd.Series(s)
+            if a.iloc[-20:].mean()>a.iloc[-60:].mean(): k=d; break
+        out.append(f"{int(g*100)}%:{k}")
+    print(f"SIM|{n}|" + " ".join(out))
