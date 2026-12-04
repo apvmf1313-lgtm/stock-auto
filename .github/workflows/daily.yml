@@ -2,8 +2,15 @@ name: daily-report
 
 on:
   schedule:
-    - cron: "30 9 * * 1-5"
-  workflow_dispatch: {}
+    # 예비용. 정시 실행은 외부 알람(cron-job.org)이 workflow_dispatch 로 호출한다.
+    # 둘 다 돌아도 run_guard.py 가 하루 한 번만 실행되게 막는다.
+    - cron: "45 9 * * 1-5"   # 18:45 KST
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "강제 실행 (시간대·오늘 실행 여부 무시)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -13,7 +20,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main          # 앞선 실행이 올린 최신 기록(run_marks.json)을 보도록 최신 main 을 받음
+      - name: 오늘 이미 실행했는지·실행 시간대인지 확인
+        id: check
+        working-directory: stock_auto
+        env:
+          FORCE: ${{ inputs.force }}
+        run: python3 run_guard.py check daily --docs ../docs
+
   report:
+    needs: guard
+    if: needs.guard.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     defaults:
@@ -21,6 +46,8 @@ jobs:
         working-directory: stock_auto
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - uses: actions/setup-python@v6
         with:
@@ -42,6 +69,9 @@ jobs:
 
       - name: 목록 페이지 생성
         run: python make_index.py ../docs
+
+      - name: 오늘 리포트 실행 기록
+        run: python run_guard.py mark daily --docs ../docs
 
       - name: 리포트 커밋
         run: |
