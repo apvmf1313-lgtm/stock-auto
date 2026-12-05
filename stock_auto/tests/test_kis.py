@@ -81,3 +81,54 @@ def test_rate_limit_retry():
 
     f = kis(Limited()).fundamentals(["005930"], "x")
     assert f.loc["005930", "per"] == pytest.approx(12.5) and Limited.calls == 2
+
+
+def test_breaker_off_by_default_keeps_old_behavior():
+    class Down(FakeSession):
+        def get(self, url, params, timeout, headers):
+            raise TimeoutError("timeout")
+
+    k = kis(Down())
+    assert k.max_conn_failures is None
+    f = k.fundamentals(["005930", "000660"], "x")          # 종목별 실패는 NaN (기존과 동일)
+    assert f["per"].isna().all()
+
+
+def test_breaker_stops_calls_after_consecutive_failures():
+    class Down(FakeSession):
+        def get(self, url, params, timeout, headers):
+            self.gets.append(url)
+            raise TimeoutError("timeout")
+
+    s = Down()
+    k = kis(s)
+    k.max_conn_failures = 3
+    with pytest.raises(RuntimeError, match="응답 없음"):
+        k.fundamentals([f"{i:06d}" for i in range(50)], "x")
+    assert len(s.gets) == 3                                  # 50번이 아니라 3번만 기다림
+    with pytest.raises(RuntimeError):
+        k.flows("005930", "2026-01-01", "2026-12-31")
+    assert len(s.gets) == 3
+
+
+def test_breaker_resets_on_success():
+    class Flaky(FakeSession):
+        n = 0
+
+        def get(self, url, params, timeout, headers):
+            Flaky.n += 1
+            if Flaky.n % 2:
+                raise TimeoutError("timeout")
+            return super().get(url, params, timeout, headers)
+
+    k = kis(Flaky())
+    k.max_conn_failures = 2
+    f = k.fundamentals([f"{i:06d}" for i in range(6)], "x")  # 실패-성공 반복은 차단하지 않음
+    assert k._down_error is None and f["per"].notna().sum() == 3
+
+
+def test_breaker_env(monkeypatch):
+    monkeypatch.setenv("KIS_MAX_CONN_FAILURES", "5")
+    assert kis(FakeSession()).max_conn_failures == 5
+    monkeypatch.delenv("KIS_MAX_CONN_FAILURES")
+    assert kis(FakeSession()).max_conn_failures is None
