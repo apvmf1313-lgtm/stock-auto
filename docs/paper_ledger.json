@@ -13,8 +13,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -30,8 +30,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 100.0,
    "trades": []
   },
@@ -47,8 +47,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 82025.0,
+   "last_bar": "2026-12-10",
+   "last_close": 83695.0,
    "equity": 100.0,
    "trades": []
   },
@@ -64,8 +64,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -81,8 +81,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 100.0,
    "trades": []
   },
@@ -98,8 +98,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 76600.0,
+   "last_bar": "2026-12-10",
+   "last_close": 79900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -115,8 +115,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 171500.0,
+   "last_bar": "2026-12-10",
+   "last_close": 170400.0,
    "equity": 100.0,
    "trades": []
   },
@@ -132,8 +132,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 52300.0,
+   "last_bar": "2026-12-10",
+   "last_close": 54100.0,
    "equity": 100.0,
    "trades": []
   },
@@ -142,17 +142,26 @@
    "name": "삼성전자",
    "started": "2026-11-25",
    "start_price": 170700.0,
-   "cash": 0.0,
-   "shares": 0.0005382749326145553,
-   "entry_price": 185500.0,
-   "entry_date": "2026-12-07",
-   "entry_value": 100.0,
-   "pending": "sell",
-   "pending_reason": "매도 조건",
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
-   "equity": 98.18134770889489,
-   "trades": []
+   "cash": 100.4526795283019,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
+   "pending": null,
+   "pending_reason": null,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
+   "equity": 100.4526795283019,
+   "trades": [
+    {
+     "entry_date": "2026-12-07",
+     "exit_date": "2026-12-10",
+     "entry": 185500.0,
+     "exit": 186900.0,
+     "ret": 0.004526795283019025,
+     "reason": "매도 조건"
+    }
+   ]
   },
   "단기추세|SK하이닉스": {
    "strategy": "단기추세",
@@ -166,8 +175,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 94.70402823485415,
    "trades": [
     {
@@ -192,9 +201,9 @@
    "entry_value": 100.0,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 82025.0,
-   "equity": 94.2485184119678,
+   "last_bar": "2026-12-10",
+   "last_close": 83695.0,
+   "equity": 96.1673849252014,
    "trades": []
   },
   "장기추세|삼성전자": {
@@ -209,8 +218,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -226,8 +235,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 100.0,
    "trades": []
   },
@@ -243,8 +252,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 82025.0,
+   "last_bar": "2026-12-10",
+   "last_close": 83695.0,
    "equity": 100.0,
    "trades": []
   },
@@ -260,8 +269,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -277,8 +286,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 100.0,
    "trades": []
   },
@@ -294,8 +303,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 76600.0,
+   "last_bar": "2026-12-10",
+   "last_close": 79900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -311,8 +320,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 171500.0,
+   "last_bar": "2026-12-10",
+   "last_close": 170400.0,
    "equity": 100.0,
    "trades": []
   },
@@ -328,8 +337,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 52300.0,
+   "last_bar": "2026-12-10",
+   "last_close": 54100.0,
    "equity": 100.0,
    "trades": []
   },
@@ -345,8 +354,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 82025.0,
+   "last_bar": "2026-12-10",
+   "last_close": 83695.0,
    "equity": 100.0,
    "trades": []
   },
@@ -362,8 +371,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 182400.0,
+   "last_bar": "2026-12-10",
+   "last_close": 186900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -379,8 +388,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 1229000.0,
+   "last_bar": "2026-12-10",
+   "last_close": 1268000.0,
    "equity": 100.0,
    "trades": []
   },
@@ -396,8 +405,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 76600.0,
+   "last_bar": "2026-12-10",
+   "last_close": 79900.0,
    "equity": 100.0,
    "trades": []
   },
@@ -413,8 +422,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 171500.0,
+   "last_bar": "2026-12-10",
+   "last_close": 170400.0,
    "equity": 100.0,
    "trades": []
   },
@@ -430,8 +439,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-09",
-   "last_close": 52300.0,
+   "last_bar": "2026-12-10",
+   "last_close": 54100.0,
    "equity": 100.0,
    "trades": []
   }
@@ -760,12 +769,48 @@
    "strategy": "눌림+수급(예시)",
    "equity": 100.0,
    "buy_hold": 114.70221556128892
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "장기추세",
+   "equity": 100.0,
+   "buy_hold": 115.6761192726655
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "추세추종(예시)",
+   "equity": 100.0,
+   "buy_hold": 115.6761192726655
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "눌림+수급(예시)",
+   "equity": 100.0,
+   "buy_hold": 117.6288342862154
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "수급추종",
+   "equity": 100.0,
+   "buy_hold": 117.6288342862154
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "단기추세",
+   "equity": 97.10803089611915,
+   "buy_hold": 115.6761192726655
+  },
+  {
+   "date": "2026-12-10",
+   "strategy": "과매도반등",
+   "equity": 100.0,
+   "buy_hold": 117.09589986890204
   }
  ],
  "last_events": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "events": [
-   "삼성전자(단기추세) 매도 조건 → 다음 거래일 종가에 가상 매도 예정"
+   "삼성전자(단기추세) 가상 매도 체결 186,900.00 (+0.5%, 매도 조건)"
   ]
  }
 }
