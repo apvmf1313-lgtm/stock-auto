@@ -106,6 +106,14 @@ class KisProvider(LiveProvider):
         self.http = session or requests.Session()
         self._token = None
         self._token_error = None
+        # 연결 차단기(선택): 연결 실패·시간 초과가 연속 N번이면 이번 실행에서는 KIS 호출을 멈춘다.
+        # 기본 꺼짐(기존 동작 그대로). daily 워크플로가 환경변수 KIS_MAX_CONN_FAILURES 로만 켠다(주문 워크플로는 안 켬).
+        import os
+
+        n = os.environ.get("KIS_MAX_CONN_FAILURES", "").strip()
+        self.max_conn_failures = int(n) if n.isdigit() and int(n) > 0 else None
+        self._conn_failures = 0
+        self._down_error = None
 
     def _token_get(self) -> str:
         if self._token_error:              # 토큰 발급은 분당 1회 제한 → 실패 시 재시도하지 않음
@@ -123,12 +131,26 @@ class KisProvider(LiveProvider):
     def _get(self, path: str, tr_id: str, params: dict) -> dict:
         import time
 
+        if self._down_error:               # 차단기가 열렸으면 기다리지 않고 바로 실패
+            raise self._down_error
         for attempt in range(4):
             time.sleep(self.pause * (1 + 2 * attempt))   # 재시도할수록 더 오래 쉼
-            r = self.http.get(f"{self.base}{path}", params=params, timeout=15, headers={
-                "content-type": "application/json; charset=utf-8",
-                "authorization": f"Bearer {self._token_get()}",
-                "appkey": self.key, "appsecret": self.secret, "tr_id": tr_id, "custtype": "P"})
+            try:
+                r = self.http.get(f"{self.base}{path}", params=params, timeout=15, headers={
+                    "content-type": "application/json; charset=utf-8",
+                    "authorization": f"Bearer {self._token_get()}",
+                    "appkey": self.key, "appsecret": self.secret, "tr_id": tr_id, "custtype": "P"})
+            except Exception as e:
+                if self.max_conn_failures is None or self._token_error:
+                    raise
+                self._conn_failures += 1
+                if self._conn_failures >= self.max_conn_failures:
+                    self._down_error = RuntimeError(
+                        f"KIS 서버 응답 없음({self._conn_failures}번 연속 실패) — 이번 실행에서는 KIS 조회 생략: {e}")
+                    print(self._down_error, flush=True)
+                    raise self._down_error from e
+                raise
+            self._conn_failures = 0
             data = r.json()
             if data.get("rt_cd") == "0":
                 return data
@@ -144,7 +166,7 @@ class KisProvider(LiveProvider):
                 o = self._get("/uapi/domestic-stock/v1/quotations/inquire-price", "FHKST01010100",
                               {"FID_COND_MRKT_DIV_CODE": "J", "FID_INPUT_ISCD": c})["output"]
             except Exception:
-                if self._token_error:
+                if self._token_error or self._down_error:
                     raise
                 o = {}               # 한 종목 실패는 NaN 처리
             rows[c] = {"per": pd.to_numeric(o.get("per"), errors="coerce"),
