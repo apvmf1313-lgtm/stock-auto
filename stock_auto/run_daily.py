@@ -46,7 +46,7 @@ def main() -> int:
         try:
             mb = bk.MockBroker(provider, os.environ["KIS_ACCOUNT_NO"])
             bled = bk.load(out / "broker_ledger.json")
-            res["broker"] = {"balance": mb.balance(), "capital": cfg["broker"]["capital_krw"],
+            res["broker"] = {"balance": mb.balance(), "capital": cfg["broker"].get("account_krw") or cfg["broker"]["capital_krw"],
                              "strategies": cfg["broker"]["strategies"], "orders": bled["orders"][-15:][::-1]}
         except Exception as e:
             res["errors"].append(f"모의 계좌 조회 실패: {e}")

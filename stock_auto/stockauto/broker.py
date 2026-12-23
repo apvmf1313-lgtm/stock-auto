@@ -104,21 +104,31 @@ def save(led: dict, path) -> None:
 
 # ---------- 주문 계획 (순수 함수: 테스트 가능) ----------
 def plan(cfg: dict, paper_led: dict, bled: dict) -> list[dict]:
-    """가상 장부의 예약 중 계좌에 적용할 규칙의 것만 골라 주문 후보를 만든다(수량은 실행 시 결정)."""
+    """가상 장부의 예약 중 계좌에 적용할 규칙의 것만 골라 주문 후보를 만든다(수량은 실행 시 결정).
+
+    - capital_krw 는 slot_krw 에 없는 규칙끼리 나눈다(규칙 → 종목 순으로 균등).
+    - slot_krw 에 적은 규칙은 종목당 고정 금액. 이 규칙의 매수에는 reserve(기존 규칙 중 아직 안 산
+      종목들의 배정액 합계)가 붙어, 실행 때 그만큼의 예수금은 쓰지 않는다.
+    """
     bcfg = cfg["broker"]
     chosen = bcfg["strategies"]
+    fixed = bcfg.get("slot_krw") or {}
     strat_map = {s["name"]: s for s in cfg.get("signals", [])}
     codes = {w["name"]: w.get("code") for w in cfg["watchlist"]}
-    budget_per_strat = bcfg["capital_krw"] / max(1, len(chosen))
-    out = []
+    shared = [s for s in chosen if s not in fixed]
+    budget_per_strat = bcfg["capital_krw"] / max(1, len(shared))
+    out, reserve = [], 0.0
     for sname in chosen:
         st = strat_map.get(sname)
         if not st:
             continue
         tickers = [t for t in st["tickers"] if codes.get(t)]
-        slot_budget = budget_per_strat / max(1, len(tickers))
+        is_fixed = sname in fixed
+        slot_budget = float(fixed[sname]) if is_fixed else budget_per_strat / max(1, len(tickers))
         for t in tickers:
             key = f"{sname}|{t}"
+            if not is_fixed and bled["slots"].get(key, {}).get("qty", 0) <= 0:
+                reserve += slot_budget
             ps = paper_led.get("slots", {}).get(key)
             if not ps or ps.get("pending") not in ("buy", "sell"):
                 continue
@@ -126,8 +136,12 @@ def plan(cfg: dict, paper_led: dict, bled: dict) -> list[dict]:
             if bled["done"].get(key) == token:
                 continue
             out.append({"key": key, "strategy": sname, "name": t, "code": codes[t], "side": ps["pending"],
-                        "reason": ps.get("pending_reason"), "token": token, "budget": slot_budget})
-    out.sort(key=lambda a: 0 if a["side"] == "sell" else 1)   # 매도 먼저
+                        "reason": ps.get("pending_reason"), "token": token, "budget": slot_budget,
+                        "fixed": is_fixed})
+    for a in out:
+        a["reserve"] = reserve if a["fixed"] else 0.0
+    # 매도 먼저, 그다음 기존 규칙 매수, 마지막에 고정 금액 규칙 매수
+    out.sort(key=lambda a: 0 if a["side"] == "sell" else (2 if a["fixed"] else 1))
     return out
 
 
@@ -137,6 +151,7 @@ def execute(actions: list[dict], broker, bled: dict, today: str) -> list[str]:
         return msgs
     bal = broker.balance()
     cash = bal["cash"]
+    reserve = max((a.get("reserve", 0.0) for a in actions), default=0.0)   # 기존 규칙 몫으로 남겨 둘 예수금
     for a in actions:
         slot = bled["slots"].setdefault(a["key"], {"qty": 0})
         rec = {"date": today, **{k: a[k] for k in ("key", "name", "code", "side", "reason")}}
@@ -153,10 +168,16 @@ def execute(actions: list[dict], broker, bled: dict, today: str) -> list[str]:
                 bled["done"][a["key"]] = a["token"]
                 continue
             px = broker.price(a["code"])
-            qty = math.floor(min(a["budget"], cash / 1.003) / px)
+            usable = cash - reserve if a.get("fixed") else cash
+            qty = math.floor(min(a["budget"], max(0.0, usable) / 1.003) / px)
             if qty <= 0:
                 bled["done"][a["key"]] = a["token"]
-                why = "현금 부족" if cash < px else f"배정액 {a['budget']:,.0f}원 < 1주 {px:,.0f}원"
+                if a["budget"] < px:
+                    why = f"배정액 {a['budget']:,.0f}원 < 1주 {px:,.0f}원"
+                elif a.get("fixed") and usable < px:
+                    why = f"현금 부족 (기존 규칙 몫 {reserve:,.0f}원은 남겨 둠)"
+                else:
+                    why = "현금 부족"
                 msgs.append(f"{a['name']}({a['strategy']}) 매수 건너뜀: {why}")
                 rec.update(ok=False, qty=0, msg=why)
                 bled["orders"].append(rec)
@@ -173,6 +194,8 @@ def execute(actions: list[dict], broker, bled: dict, today: str) -> list[str]:
             if a["side"] == "buy":
                 slot.update(qty=qty, entry_date=today)
                 cash -= qty * rec["est_price"] * 1.003
+                if not a.get("fixed"):
+                    reserve = max(0.0, reserve - a["budget"])   # 산 만큼 남겨 둘 몫도 줄어든다
             else:
                 slot.update(qty=slot["qty"] - qty)
             msgs.append(f"✅ {a['name']} {side_kr} {qty}주 시장가 ({a['strategy']}, {a['reason']})")
