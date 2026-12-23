@@ -74,3 +74,52 @@ pytest -q                           # 계산 로직 테스트
 - GitHub Secrets: `KIS_APP_KEY`, `KIS_APP_SECRET`. `config.yaml` 의 `kis.env`: `demo`(모의투자 키, 권장) / `real`.
 - 투자자 매매동향은 최근 약 30거래일만 제공되므로 `docs/flows/<종목코드>.csv` 에 매일 누적합니다.
 - 순매수 금액 = 순매수 수량 × 종가 로 계산합니다.
+
+## 정시 실행: 외부 알람(cron-job.org) → GitHub Actions
+GitHub 예약 실행(schedule)은 무료 계정에서 수십 분씩 늦어질 수 있어, 무료 알람 서비스가 정확한 시각에
+GitHub API로 워크플로를 실행시킨다. GitHub 예약 실행은 **예비용**으로 조금 늦게(09:20, 18:45 KST) 남겨 둔다.
+
+| 작업 | 외부 알람 | 예비 schedule | 허용 시간대(KST) |
+|---|---|---|---|
+| morning-orders (모의 주문) | 평일 09:05 | 평일 09:20 | 09:00~15:00 |
+| daily-report (리포트) | 평일 18:30 | 평일 18:45 | 18:00~23:59 |
+
+**중복 실행 방지** (`run_guard.py`, 기록 파일 `docs/run_marks.json`)
+- 각 실행은 먼저 최신 main을 받아 "오늘 이미 실행했는지"를 확인하고, 했으면 아무것도 하지 않고 끝난다.
+- 두 워크플로는 같은 concurrency 그룹이라 동시에 돌지 않는다(뒤 실행은 앞 실행이 기록을 올린 뒤 시작).
+- 주문은 시도만 해도 기록한다(실패해도). 실패 후 다시 돌리려면 Actions → morning-orders →
+  `Run workflow` → **강제 실행** 체크. 강제로 돌려도 이미 들어간 예약은 broker_ledger 덕분에 다시 주문하지 않는다.
+- 주말·허용 시간대 밖 호출은 건너뛴다(예비 실행이 장 마감 후까지 밀리면 주문하지 않음).
+
+### 1) GitHub 토큰 만들기 (Actions 실행 권한만)
+1. GitHub 오른쪽 위 프로필 사진 → **Settings** → 왼쪽 맨 아래 **Developer settings**
+2. **Personal access tokens → Fine-grained tokens → Generate new token**
+3. Token name: `cron-job-dispatch` / Expiration: 1년(만료일을 달력에 적어 두기)
+4. Repository access: **Only select repositories → stock-auto** 하나만
+5. Permissions → Repository permissions → **Actions: Read and write** (Metadata: Read-only는 자동). 다른 권한은 건드리지 않음
+6. **Generate token** → 나온 `github_pat_...` 값을 복사. 이 화면을 벗어나면 다시 볼 수 없다.
+   - 이 값은 **cron-job.org 에만** 붙여 넣는다. 저장소 파일·커밋·메신저에 절대 올리지 않는다.
+
+### 2) cron-job.org 작업 2개 등록
+1. https://cron-job.org 가입(무료) → 로그인 → 오른쪽 위 계정 설정에서 **Timezone: Asia/Seoul** 확인
+2. **Dashboard → Create cronjob**, 아래 값 입력
+
+| 항목 | 모의 주문 | 리포트 |
+|---|---|---|
+| Title | stock-auto 09:05 주문 | stock-auto 18:30 리포트 |
+| URL | `https://api.github.com/repos/apvmf1313-lgtm/stock-auto/actions/workflows/morning-orders.yml/dispatches` | `https://api.github.com/repos/apvmf1313-lgtm/stock-auto/actions/workflows/daily.yml/dispatches` |
+| Execution schedule | Custom → 매일이 아닌 **월~금**, 09:05 | **월~금**, 18:30 |
+| Time zone | Asia/Seoul | Asia/Seoul |
+
+3. **ADVANCED** 탭
+   - Request method: **POST**
+   - Headers(Add 로 3개):
+     - `Authorization` : `Bearer github_pat_...(1에서 복사한 값)`
+     - `Accept` : `application/vnd.github+json`
+     - `X-GitHub-Api-Version` : `2022-11-28`
+   - Request body: `{"ref":"main"}`
+4. **Notifications** 탭: "execution fails" 알림 켜기(토큰 만료 등으로 실패하면 메일)
+5. 저장 후 작업 목록에서 **TEST RUN** → 응답 코드 **204** 면 성공
+   - 확인: GitHub Actions 탭에 `workflow_dispatch` 로 실행이 하나 생긴다. 허용 시간대 밖에 테스트하면
+     guard 단계에서 "허용 시간대 밖 — 건너뜀"으로 끝나는 것이 정상(주문 안 들어감).
+   - 401: 토큰 값/`Bearer ` 띄어쓰기 확인. 403/404: 토큰의 저장소 선택·Actions 권한 확인. 422: body 확인.
