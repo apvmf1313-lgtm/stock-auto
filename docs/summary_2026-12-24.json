@@ -1,0 +1,543 @@
+{
+  "as_of": "2026-12-24",
+  "checklist": [
+    {
+      "name": "SCHD",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "케이씨텍",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "미코",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "와이씨",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "엑시콘",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "큐알티",
+      "met": 1,
+      "evaluable": 1
+    },
+    {
+      "name": "삼성전자",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "SK하이닉스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "DB하이텍",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "한미반도체",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "리노공업",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "KODEX 200",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "원익IPS",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "주성엔지니어링",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "피에스케이",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "이오테크닉스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "유진테크",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "테스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "피에스케이홀딩스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "에이피티씨",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "제우스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "에스티아이",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "유니셈",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "지에스티",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "엘오티베큠",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "오로스테크놀로지",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "넥스틴",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "파크시스템스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "한양이엔지",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "신성이엔지",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "솔브레인",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "동진쎄미켐",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "한솔케미칼",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "이엔에프테크놀로지",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "디엔에프",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "에스앤에스텍",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "원익머트리얼즈",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "후성",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "엠케이전자",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "티씨케이",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "하나머티리얼즈",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "원익QnC",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "코미코",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "월덱스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "비씨엔씨",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "에프에스티",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "하나마이크론",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "테크윙",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "디아이",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "티에스이",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "두산테스나",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "ISC",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "마이크로투나노",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "오킨스전자",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "제너셈",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "인텍플러스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "심텍",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "대덕전자",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "해성디에스",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "티엘비",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "LS",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "대한전선",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "가온전선",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "LS에코에너지",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "일진전기",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "대원전선",
+      "met": 0,
+      "evaluable": 1
+    },
+    {
+      "name": "LS마린솔루션",
+      "met": 0,
+      "evaluable": 1
+    }
+  ],
+  "gap_alerts": [],
+  "broker": null,
+  "paper_events": [
+    "SK하이닉스(단기추세) 가상 매도 체결 1,178,000.00 (-0.2%, 매도 조건)"
+  ],
+  "signals": [
+    {
+      "strategy": "추세추종(예시)",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "추세추종(예시)",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "추세추종(예시)",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "DB하이텍",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "눌림+수급(예시)",
+      "name": "리노공업",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "단기추세",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "장기추세",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "DB하이텍",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "리노공업",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "과매도반등",
+      "name": "KODEX 200",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "삼성전자",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "SK하이닉스",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "DB하이텍",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "한미반도체",
+      "state": "해당없음"
+    },
+    {
+      "strategy": "수급추종",
+      "name": "리노공업",
+      "state": "해당없음"
+    }
+  ],
+  "flow_states": {},
+  "errors": [
+    "PER/PBR 수집 실패: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 삼성전자: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 SK하이닉스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 DB하이텍: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 한미반도체: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 리노공업: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 KODEX 200: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 원익IPS: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 주성엔지니어링: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 피에스케이: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 이오테크닉스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 유진테크: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 테스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 케이씨텍: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 피에스케이홀딩스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 에이피티씨: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 제우스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 에스티아이: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 유니셈: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 지에스티: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 엘오티베큠: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 오로스테크놀로지: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 넥스틴: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 파크시스템스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 한양이엔지: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 신성이엔지: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 솔브레인: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 동진쎄미켐: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 한솔케미칼: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 이엔에프테크놀로지: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 디엔에프: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 에스앤에스텍: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 원익머트리얼즈: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 후성: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 엠케이전자: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 티씨케이: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 하나머티리얼즈: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 원익QnC: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 코미코: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 월덱스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 비씨엔씨: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 미코: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 에프에스티: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 하나마이크론: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 테크윙: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 디아이: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 와이씨: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 티에스이: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 두산테스나: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 ISC: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 엑시콘: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 마이크로투나노: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 오킨스전자: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 제너셈: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 인텍플러스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 큐알티: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 심텍: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 대덕전자: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 해성디에스: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 티엘비: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 LS: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 대한전선: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 가온전선: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 LS에코에너지: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 일진전기: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 대원전선: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "수급 수집 실패 LS마린솔루션: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))",
+    "모의 계좌 조회 실패: KIS 서버 응답 없음(5번 연속 실패) — 이번 실행에서는 KIS 조회 생략: HTTPSConnectionPool(host='openapivts.koreainvestment.com', port=29443): Max retries exceeded with url: /oauth2/tokenP (Caused by ConnectTimeoutError(<HTTPSConnection(host='openapivts.koreainvestment.com', port=29443) at 0x7ff67cd6c1d0>, 'Connection to openapivts.koreainvestment.com timed out. (connect timeout=15)'))"
+  ]
+}
