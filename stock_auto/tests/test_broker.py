@@ -82,3 +82,36 @@ def test_refuses_real_server():
 def test_parse_account():
     assert bk.parse_account("50225326") == ("50225326", "01")
     assert bk.parse_account("50225326-01") == ("50225326", "01")
+
+
+CFG_FIXED = {
+    "watchlist": [{"name": "A", "code": "000001"}, {"name": "B", "code": "000002"}, {"name": "X", "code": "000009"}],
+    "signals": [{"name": "R1", "tickers": ["A", "B"]}, {"name": "R1-확장", "tickers": ["X"]}],
+    "broker": {"capital_krw": 1_000_000, "strategies": ["R1", "R1-확장"], "slot_krw": {"R1-확장": 300_000}},
+}
+
+
+def test_fixed_slot_keeps_existing_budget():
+    led = bk.load("/nonexistent")
+    acts = bk.plan(CFG_FIXED, paper(R1_A="buy", **{"R1-확장_X": "buy"}), led)
+    by = {a["key"]: a for a in acts}
+    assert by["R1|A"]["budget"] == pytest.approx(500_000)          # 고정 규칙은 capital 나누기에서 빠짐
+    assert by["R1-확장|X"]["budget"] == pytest.approx(300_000)
+    assert by["R1-확장|X"]["reserve"] == pytest.approx(1_000_000)  # A·B 둘 다 아직 안 삼
+    assert [a["key"] for a in acts] == ["R1|A", "R1-확장|X"]         # 기존 규칙 매수가 먼저
+
+
+def test_fixed_slot_uses_only_cash_above_reserve():
+    led = bk.load("/nonexistent")
+    # 예수금 140만원: A 50만원어치 산 뒤 남은 몫(B 50만원)을 빼면 약 40만원 → X 는 30만원까지
+    fb = FakeBroker(cash=1_400_000, prices={"000001": 100_000, "000009": 100_000})
+    acts = bk.plan(CFG_FIXED, paper(R1_A="buy", **{"R1-확장_X": "buy"}), led)
+    bk.execute(acts, fb, led, "d")
+    assert fb.orders == [("000001", 5, "buy"), ("000009", 3, "buy")]
+
+
+def test_fixed_slot_skips_when_cash_reserved():
+    led = bk.load("/nonexistent")
+    fb = FakeBroker(cash=1_000_000, prices={"000009": 100_000})
+    msgs = bk.execute(bk.plan(CFG_FIXED, paper(**{"R1-확장_X": "buy"}), led), fb, led, "d")
+    assert fb.orders == [] and "현금 부족" in msgs[0]
