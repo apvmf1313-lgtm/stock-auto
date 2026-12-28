@@ -115,3 +115,30 @@ def test_fixed_slot_skips_when_cash_reserved():
     fb = FakeBroker(cash=1_000_000, prices={"000009": 100_000})
     msgs = bk.execute(bk.plan(CFG_FIXED, paper(**{"R1-확장_X": "buy"}), led), fb, led, "d")
     assert fb.orders == [] and "현금 부족" in msgs[0]
+
+
+@pytest.mark.parametrize("output2, cash", [
+    ({"dnca_tot_amt": "10000000", "prvs_rcdl_excc_amt": "5500000"}, 5_500_000),    # 산 금액이 아직 결제 전
+    ({"dnca_tot_amt": "5500000", "prvs_rcdl_excc_amt": "6000000"}, 5_500_000),     # 판 금액이 아직 결제 전 → 들어온 뒤에 사용
+    ({"dnca_tot_amt": "10000000", "prvs_rcdl_excc_amt": "0"}, 0),                  # 전부 결제 예정
+    ({"dnca_tot_amt": "10000000", "prvs_rcdl_excc_amt": ""}, 10_000_000),          # 값이 없으면 예수금 그대로
+    ({"dnca_tot_amt": "10000000"}, 10_000_000),
+])
+def test_cash_excludes_unsettled_buys(monkeypatch, output2, cash):
+    kis = KisProvider("k", "s", env="demo", session=object())
+    monkeypatch.setattr(kis, "_get", lambda *a, **k: {"output1": [], "output2": [output2]})
+    assert bk.MockBroker(kis, "50225326").balance()["cash"] == cash
+
+
+def test_next_day_fixed_slot_does_not_spend_reserve(monkeypatch):
+    """전날 확장 규칙이 40만원을 쓴 뒤, 결제 전이라 예수금이 그대로여도 기존 규칙 몫 100만원은 건드리지 않는다."""
+    kis = KisProvider("k", "s", env="demo", session=object())
+    monkeypatch.setattr(kis, "_get", lambda *a, **k: {
+        "output1": [], "output2": [{"dnca_tot_amt": "1400000", "prvs_rcdl_excc_amt": "1000000"}]})
+    mb = bk.MockBroker(kis, "50225326")
+    monkeypatch.setattr(mb, "price", lambda code: 100_000)
+    orders = []
+    monkeypatch.setattr(mb, "order", lambda *a: orders.append(a) or {"ok": True, "odno": "1", "msg": ""})
+    led = bk.load("/nonexistent")
+    msgs = bk.execute(bk.plan(CFG_FIXED, paper(**{"R1-확장_X": "buy"}), led), mb, led, "d")
+    assert orders == [] and "현금 부족" in msgs[0]

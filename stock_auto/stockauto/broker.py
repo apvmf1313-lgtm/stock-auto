@@ -71,7 +71,12 @@ class MockBroker:
                     "value": num(o.get("evlu_amt")), "pnl": num(o.get("evlu_pfls_amt")),
                     "pnl_rt": num(o.get("evlu_pfls_rt")) / 100}
         s = (d.get("output2") or [{}])[0]
-        return {"cash": num(s.get("dnca_tot_amt")), "total": num(s.get("tot_evlu_amt")),
+        # 주식 대금은 이틀 뒤 결제되므로 예수금총금액(dnca_tot_amt)에는 어제·오늘 산 금액이 아직 남아 있을 수 있다.
+        # 결제 예정분까지 반영한 가수도정산금액(prvs_rcdl_excc_amt)이 더 작으면 그 값을 쓴다(이미 쓴 돈을 다시 쓰지 않도록).
+        deposit = num(s.get("dnca_tot_amt"))
+        settled = s.get("prvs_rcdl_excc_amt")
+        cash = deposit if settled in (None, "") else min(deposit, num(settled))
+        return {"cash": cash, "deposit": deposit, "total": num(s.get("tot_evlu_amt")),
                 "pnl": num(s.get("evlu_pfls_smtl_amt")), "holdings": holdings}
 
     def order(self, code: str, qty: int, side: str) -> dict:
@@ -151,6 +156,7 @@ def execute(actions: list[dict], broker, bled: dict, today: str) -> list[str]:
         return msgs
     bal = broker.balance()
     cash = bal["cash"]
+    print(f"예수금 {bal.get('deposit', cash):,.0f}원 / 결제 예정 반영 후 주문에 쓸 수 있는 금액 {cash:,.0f}원")
     reserve = max((a.get("reserve", 0.0) for a in actions), default=0.0)   # 기존 규칙 몫으로 남겨 둘 예수금
     for a in actions:
         slot = bled["slots"].setdefault(a["key"], {"qty": 0})
