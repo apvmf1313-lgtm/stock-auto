@@ -47,8 +47,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-29",
-   "last_close": 81115.0,
+   "last_bar": "2026-12-28",
+   "last_close": 79630.0,
    "equity": 100.0,
    "trades": []
   },
@@ -209,8 +209,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-29",
-   "last_close": 81115.0,
+   "last_bar": "2026-12-28",
+   "last_close": 79630.0,
    "equity": 91.3880485888953,
    "trades": [
     {
@@ -269,8 +269,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-29",
-   "last_close": 81115.0,
+   "last_bar": "2026-12-28",
+   "last_close": 79630.0,
    "equity": 100.0,
    "trades": []
   },
@@ -371,8 +371,8 @@
    "entry_value": null,
    "pending": null,
    "pending_reason": null,
-   "last_bar": "2026-12-29",
-   "last_close": 81115.0,
+   "last_bar": "2026-12-28",
+   "last_close": 79630.0,
    "equity": 100.0,
    "trades": []
   },
@@ -619,16 +619,16 @@
    "name": "제우스",
    "started": "2026-12-28",
    "start_price": 11160.0,
-   "cash": 0.0,
-   "shares": 0.008637543252595156,
-   "entry_price": 11560.0,
-   "entry_date": "2026-12-24",
-   "entry_value": 100.0,
-   "pending": null,
-   "pending_reason": null,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
+   "pending": "buy",
+   "pending_reason": "매수 조건",
    "last_bar": "2026-12-28",
    "last_close": 11160.0,
-   "equity": 96.39498269896194,
+   "equity": 100.0,
    "trades": []
   },
   "추세추종-확장|에스티아이": {
@@ -840,16 +840,16 @@
    "name": "이엔에프테크놀로지",
    "started": "2026-12-28",
    "start_price": 40000.0,
-   "cash": 0.0,
-   "shares": 0.0023944844124700244,
-   "entry_price": 41700.0,
-   "entry_date": "2026-12-24",
-   "entry_value": 100.0,
-   "pending": null,
-   "pending_reason": null,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
+   "pending": "buy",
+   "pending_reason": "매수 조건",
    "last_bar": "2026-12-28",
    "last_close": 40000.0,
-   "equity": 95.77937649880097,
+   "equity": 100.0,
    "trades": []
   },
   "추세추종-확장|디엔에프": {
@@ -1069,7 +1069,7 @@
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
-   "last_close": 29207.919921875,
+   "last_close": 29500.0,
    "equity": 100.0,
    "trades": []
   },
@@ -1367,16 +1367,16 @@
    "name": "LS",
    "started": "2026-12-28",
    "start_price": 225500.0,
-   "cash": 0.0,
-   "shares": 0.0004427937915742794,
-   "entry_price": 225500.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 225500.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "추세추종-확장|대한전선": {
@@ -1401,16 +1401,16 @@
    "name": "가온전선",
    "started": "2026-12-28",
    "start_price": 224500.0,
-   "cash": 0.0,
-   "shares": 0.00044476614699331854,
-   "entry_price": 224500.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 224500.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "추세추종-확장|LS에코에너지": {
@@ -1435,16 +1435,16 @@
    "name": "일진전기",
    "started": "2026-12-28",
    "start_price": 62100.0,
-   "cash": 0.0,
-   "shares": 0.0016078904991948472,
-   "entry_price": 62100.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 62100.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "추세추종-확장|대원전선": {
@@ -2089,7 +2089,7 @@
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
-   "last_close": 29207.919921875,
+   "last_close": 29500.0,
    "equity": 100.0,
    "trades": []
   },
@@ -2608,16 +2608,16 @@
    "name": "케이씨텍",
    "started": "2026-12-28",
    "start_price": 109800.0,
-   "cash": 0.0,
-   "shares": 0.0009093806921675775,
-   "entry_price": 109800.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 109800.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|피에스케이홀딩스": {
@@ -2664,8 +2664,8 @@
    "entry_price": null,
    "entry_date": null,
    "entry_value": null,
-   "pending": "buy",
-   "pending_reason": "매수 조건",
+   "pending": null,
+   "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 11160.0,
    "equity": 100.0,
@@ -2710,16 +2710,16 @@
    "name": "지에스티",
    "started": "2026-12-28",
    "start_price": 41800.0,
-   "cash": 0.0,
-   "shares": 0.002388755980861244,
-   "entry_price": 41800.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 41800.0,
-   "equity": 99.85,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|엘오티베큠": {
@@ -2885,8 +2885,8 @@
    "entry_price": null,
    "entry_date": null,
    "entry_value": null,
-   "pending": "buy",
-   "pending_reason": "매수 조건",
+   "pending": null,
+   "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 40000.0,
    "equity": 100.0,
@@ -3101,16 +3101,16 @@
    "name": "에프에스티",
    "started": "2026-12-28",
    "start_price": 29500.0,
-   "cash": 0.0,
-   "shares": 0.0034185933221906116,
-   "entry_price": 29207.919921875,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
-   "last_close": 29207.919921875,
-   "equity": 99.85000000000001,
+   "last_close": 29500.0,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|하나마이크론": {
@@ -3169,16 +3169,16 @@
    "name": "와이씨",
    "started": "2026-12-28",
    "start_price": 16420.0,
-   "cash": 0.0,
-   "shares": 0.006080998781973204,
-   "entry_price": 16420.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 16420.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|티에스이": {
@@ -3237,16 +3237,16 @@
    "name": "엑시콘",
    "started": "2026-12-28",
    "start_price": 67500.0,
-   "cash": 0.0,
-   "shares": 0.0014792592592592594,
-   "entry_price": 67500.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 67500.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|마이크로투나노": {
@@ -3390,16 +3390,16 @@
    "name": "티엘비",
    "started": "2026-12-28",
    "start_price": 42600.0,
-   "cash": 0.0,
-   "shares": 0.0023438967136150237,
-   "entry_price": 42600.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 42600.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|LS": {
@@ -3407,16 +3407,16 @@
    "name": "LS",
    "started": "2026-12-28",
    "start_price": 225500.0,
-   "cash": 0.0,
-   "shares": 0.0004427937915742794,
-   "entry_price": 225500.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 225500.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|대한전선": {
@@ -3475,16 +3475,16 @@
    "name": "일진전기",
    "started": "2026-12-28",
    "start_price": 62100.0,
-   "cash": 0.0,
-   "shares": 0.0016078904991948472,
-   "entry_price": 62100.0,
-   "entry_date": "2026-12-28",
-   "entry_value": 100.0,
+   "cash": 100.0,
+   "shares": 0.0,
+   "entry_price": null,
+   "entry_date": null,
+   "entry_value": null,
    "pending": null,
    "pending_reason": null,
    "last_bar": "2026-12-28",
    "last_close": 62100.0,
-   "equity": 99.85000000000001,
+   "equity": 100.0,
    "trades": []
   },
   "수급추종-확장|대원전선": {
@@ -4281,129 +4281,64 @@
   },
   {
    "date": "2026-12-28",
-   "strategy": "눌림+수급(예시)",
+   "strategy": "장기추세",
    "equity": 100.0,
-   "buy_hold": 112.93048811159682
+   "buy_hold": 107.88568850733645
   },
   {
    "date": "2026-12-28",
    "strategy": "수급추종-확장",
    "equity": 100.0,
-   "buy_hold": 101.79984443856819
-  },
-  {
-   "date": "2026-12-28",
-   "strategy": "과매도반등-확장",
-   "equity": 100.0,
-   "buy_hold": 101.79984443856819
-  },
-  {
-   "date": "2026-12-28",
-   "strategy": "추세추종(예시)",
-   "equity": 100.0,
-   "buy_hold": 110.2860085297835
-  },
-  {
-   "date": "2026-12-28",
-   "strategy": "장기추세",
-   "equity": 100.0,
-   "buy_hold": 110.2860085297835
+   "buy_hold": 100.0
   },
   {
    "date": "2026-12-28",
    "strategy": "수급추종",
    "equity": 100.0,
-   "buy_hold": 112.93048811159682
+   "buy_hold": 109.35164985568903
+  },
+  {
+   "date": "2026-12-28",
+   "strategy": "추세추종-확장",
+   "equity": 100.0,
+   "buy_hold": 100.0
   },
   {
    "date": "2026-12-28",
    "strategy": "과매도반등",
    "equity": 100.0,
-   "buy_hold": 112.25430567498621
+   "buy_hold": 109.27194046172976
   },
   {
    "date": "2026-12-28",
-   "strategy": "추세추종-확장",
-   "equity": 99.99499999999999,
-   "buy_hold": 101.79984443856819
-  },
-  {
-   "date": "2026-12-28",
-   "strategy": "단기추세",
-   "equity": 95.44702612060159,
-   "buy_hold": 110.2860085297835
-  },
-  {
-   "date": "2026-12-29",
    "strategy": "과매도반등-확장",
    "equity": 100.0,
-   "buy_hold": 99.9834983006709
+   "buy_hold": 100.0
   },
   {
-   "date": "2026-12-29",
-   "strategy": "단기추세",
-   "equity": 95.44702612060159,
-   "buy_hold": 108.56247275672119
-  },
-  {
-   "date": "2026-12-29",
-   "strategy": "장기추세",
-   "equity": 100.0,
-   "buy_hold": 108.56247275672119
-  },
-  {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "strategy": "눌림+수급(예시)",
    "equity": 100.0,
    "buy_hold": 109.35164985568903
   },
   {
-   "date": "2026-12-29",
-   "strategy": "수급추종-확장",
-   "equity": 99.98,
-   "buy_hold": 99.9834983006709
+   "date": "2026-12-28",
+   "strategy": "단기추세",
+   "equity": 95.44702612060159,
+   "buy_hold": 107.88568850733645
   },
   {
-   "date": "2026-12-29",
-   "strategy": "추세추종-확장",
-   "equity": 99.86207265329605,
-   "buy_hold": 99.9834983006709
-  },
-  {
-   "date": "2026-12-29",
-   "strategy": "과매도반등",
-   "equity": 100.0,
-   "buy_hold": 109.61033258642213
-  },
-  {
-   "date": "2026-12-29",
+   "date": "2026-12-28",
    "strategy": "추세추종(예시)",
    "equity": 100.0,
-   "buy_hold": 108.56247275672119
-  },
-  {
-   "date": "2026-12-29",
-   "strategy": "수급추종",
-   "equity": 100.0,
-   "buy_hold": 109.35164985568903
+   "buy_hold": 107.88568850733645
   }
  ],
  "last_events": {
-  "date": "2026-12-29",
+  "date": "2026-12-28",
   "events": [
-   "LS(추세추종-확장) 가상 매수 체결 225,500.00",
-   "가온전선(추세추종-확장) 가상 매수 체결 224,500.00",
-   "일진전기(추세추종-확장) 가상 매수 체결 62,100.00",
-   "케이씨텍(수급추종-확장) 가상 매수 체결 109,800.00",
-   "제우스(수급추종-확장) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정",
-   "지에스티(수급추종-확장) 가상 매수 체결 41,800.00",
-   "이엔에프테크놀로지(수급추종-확장) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정",
-   "에프에스티(수급추종-확장) 가상 매수 체결 29,207.92",
-   "와이씨(수급추종-확장) 가상 매수 체결 16,420.00",
-   "엑시콘(수급추종-확장) 가상 매수 체결 67,500.00",
-   "티엘비(수급추종-확장) 가상 매수 체결 42,600.00",
-   "LS(수급추종-확장) 가상 매수 체결 225,500.00",
-   "일진전기(수급추종-확장) 가상 매수 체결 62,100.00"
+   "제우스(추세추종-확장) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정",
+   "이엔에프테크놀로지(추세추종-확장) 매수 조건 충족 → 다음 거래일 종가에 가상 매수 예정"
   ]
  }
 }

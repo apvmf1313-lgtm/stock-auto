@@ -49,3 +49,16 @@ def test_ledger_roundtrip(tmp_path):
     led["slots"]["k"] = {"a": 1}
     paper.save(led, tmp_path / "x.json")
     assert paper.load(tmp_path / "x.json")["slots"]["k"] == {"a": 1}
+
+
+def test_older_bar_is_ignored():
+    """재실행 때 시세 제공처가 최근 거래일을 빼고 주면, 과거 가격으로 체결하거나 신호를 다시 내지 않는다."""
+    prices = [100.0 + (i % 2) for i in range(82)]
+    led = {"version": 1, "slots": {}, "history": []}
+    paper.update(led, CFG, {"A": px_upto(prices, 81)}, {}, "d1")
+    before = dict(led["slots"]["T|A"])
+    assert before["pending"] == "buy"
+    paper.update(led, CFG, {"A": px_upto(prices, 80)}, {}, "d1")      # 하루 과거 자료
+    assert led["slots"]["T|A"] == before
+    paper.update(led, CFG, {"A": px_upto(prices, 82)}, {}, "d2")      # 다음 거래일은 정상 체결
+    assert led["slots"]["T|A"]["entry_price"] == prices[81]
