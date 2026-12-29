@@ -89,6 +89,55 @@ watchlist:
   - {name: 일진전기, yahoo: 103590.KS, code: "103590", group: 전선, kind: stock}
   - {name: 대원전선, yahoo: 006340.KS, code: "006340", group: 전선, kind: stock}
   - {name: LS마린솔루션, yahoo: 060370.KQ, code: "060370", group: 전선, kind: stock}
+  # 보안 36종목 (2026-12-30 추가). 분야별 3종목이라 PER/PBR 비교가 되도록 그룹은 '보안' 하나로 둠
+  # PC·서버 보안
+  - {name: 안랩, yahoo: 053800.KQ, code: "053800", group: 보안, kind: stock}
+  - {name: 지니언스, yahoo: 263860.KQ, code: "263860", group: 보안, kind: stock}
+  - {name: 시큐브, yahoo: 131090.KQ, code: "131090", group: 보안, kind: stock}
+  # 네트워크 보안
+  - {name: 윈스테크넷, yahoo: 136540.KQ, code: "136540", group: 보안, kind: stock}
+  - {name: 엑스게이트, yahoo: 356680.KQ, code: "356680", group: 보안, kind: stock}
+  - {name: 휴네시온, yahoo: 290270.KQ, code: "290270", group: 보안, kind: stock}
+  # 웹·메일 보안
+  - {name: 모니터랩, yahoo: 434480.KQ, code: "434480", group: 보안, kind: stock}
+  - {name: 파이오링크, yahoo: 170790.KQ, code: "170790", group: 보안, kind: stock}
+  - {name: 지란지교시큐리티, yahoo: 208350.KQ, code: "208350", group: 보안, kind: stock}
+  # 문서·자료 보안
+  - {name: 파수AI, yahoo: 150900.KQ, code: "150900", group: 보안, kind: stock}
+  - {name: 소프트캠프, yahoo: 258790.KQ, code: "258790", group: 보안, kind: stock}
+  - {name: 한싹, yahoo: 430690.KQ, code: "430690", group: 보안, kind: stock}
+  # DB·콘텐츠 암호화
+  - {name: 케이사인, yahoo: 192250.KQ, code: "192250", group: 보안, kind: stock}
+  - {name: 디지캡, yahoo: 197140.KQ, code: "197140", group: 보안, kind: stock}
+  - {name: 한컴위드, yahoo: 054920.KQ, code: "054920", group: 보안, kind: stock}
+  # 전자인증
+  - {name: 한국정보인증, yahoo: 053300.KQ, code: "053300", group: 보안, kind: stock}
+  - {name: 한국전자인증, yahoo: 041460.KQ, code: "041460", group: 보안, kind: stock}
+  - {name: 드림시큐리티, yahoo: 203650.KQ, code: "203650", group: 보안, kind: stock}
+  # 보안관제
+  - {name: 이글루, yahoo: 067920.KQ, code: "067920", group: 보안, kind: stock}
+  - {name: 싸이버원, yahoo: 356890.KQ, code: "356890", group: 보안, kind: stock}
+  - {name: 삼성SDS, yahoo: 018260.KS, code: "018260", group: 보안, kind: stock}
+  # 생체인식
+  - {name: 슈프리마, yahoo: 236200.KQ, code: "236200", group: 보안, kind: stock}
+  - {name: 유니온바이오메트릭스, yahoo: 203450.KQ, code: "203450", group: 보안, kind: stock}
+  - {name: 엑스페릭스, yahoo: 317770.KQ, code: "317770", group: 보안, kind: stock}
+  # 영상보안
+  - {name: 에스원, yahoo: 012750.KS, code: "012750", group: 보안, kind: stock}
+  - {name: 아이디스, yahoo: 143160.KQ, code: "143160", group: 보안, kind: stock}
+  - {name: 한화비전, yahoo: 489790.KS, code: "489790", group: 보안, kind: stock}
+  # 모바일 보안
+  - {name: 라온시큐어, yahoo: 042510.KQ, code: "042510", group: 보안, kind: stock}
+  - {name: 아톤, yahoo: 158430.KQ, code: "158430", group: 보안, kind: stock}
+  - {name: 유비벨록스, yahoo: 089850.KQ, code: "089850", group: 보안, kind: stock}
+  # 클라우드 보안
+  - {name: 가비아, yahoo: 079940.KQ, code: "079940", group: 보안, kind: stock}
+  - {name: 다우기술, yahoo: 023590.KS, code: "023590", group: 보안, kind: stock}
+  - {name: 케이아이엔엑스, yahoo: 093320.KQ, code: "093320", group: 보안, kind: stock}
+  # 양자보안 부품·장비
+  - {name: 우리로, yahoo: 046970.KQ, code: "046970", group: 보안, kind: stock}
+  - {name: 코위버, yahoo: 056360.KQ, code: "056360", group: 보안, kind: stock}
+  - {name: 케이씨에스, yahoo: 115500.KQ, code: "115500", group: 보안, kind: stock}
 
 # 배당/커버드콜 ETF 비교 (센트빈 기능): 총수익률 = 가격변동(NAV) + 분배금
 income_etfs: [KODEX 200, SCHD]
@@ -195,6 +244,31 @@ signals:
       - {type: smart_ratio_below, window: 20, value: 0.0}
     stop_loss: -0.08
 
+  # ── 보안 규칙 (2026-12-30 추가): 확장 규칙과 조건은 같고 대상만 보안주 ──
+  #    가비아·케이아이엔엑스는 공개매수 후 상장폐지가 추진 중이라 관찰만 하고 규칙 대상에서는 뺌.
+  - name: 추세추종-보안
+    tickers: &security [안랩, 지니언스, 시큐브, 윈스테크넷, 엑스게이트, 휴네시온, 모니터랩, 파이오링크, 지란지교시큐리티, 파수AI, 소프트캠프, 한싹, 케이사인, 디지캡, 한컴위드, 한국정보인증, 한국전자인증, 드림시큐리티, 이글루, 싸이버원, 삼성SDS, 슈프리마, 유니온바이오메트릭스, 엑스페릭스, 에스원, 아이디스, 한화비전, 라온시큐어, 아톤, 유비벨록스, 다우기술, 우리로, 코위버, 케이씨에스]
+    buy_all:
+      - {type: sma_cross_up, fast: 20, slow: 60}
+    sell_any:
+      - {type: sma_cross_down, fast: 20, slow: 60}
+    stop_loss: -0.08
+  - name: 과매도반등-보안
+    tickers: *security
+    buy_all:
+      - {type: rsi_below, n: 14, value: 30}
+    sell_any:
+      - {type: rsi_above, n: 14, value: 55}
+    stop_loss: -0.10
+  - name: 수급추종-보안
+    tickers: *security
+    buy_all:
+      - {type: smart_ratio_above, window: 20, value: 0.03}
+      - {type: sma_above, fast: 20, slow: 60}
+    sell_any:
+      - {type: smart_ratio_below, window: 20, value: 0.0}
+    stop_loss: -0.08
+
 # 모의 매매: 위 signals 규칙대로 가상으로 사고팔아 장부(paper_ledger.json)에 기록. 실제 주문 없음.
 paper:
   enabled: true
@@ -208,12 +282,15 @@ kis:
 # 계좌번호는 GitHub Secrets 의 KIS_ACCOUNT_NO 에 넣습니다. 모의 서버에서만 동작합니다(kis.env: demo 필수).
 broker:
   enabled: true
-  capital_krw: 5000000         # 기존 3개 규칙에 나눠 줄 총액 (규칙당 약 167만원, 종목 수로 다시 나눔). 나머지 500만원은 확장 규칙 몫
-  strategies: [추세추종(예시), 과매도반등, 수급추종, 추세추종-확장, 과매도반등-확장, 수급추종-확장]   # 계좌에 적용할 규칙
+  capital_krw: 5000000         # 기존 3개 규칙에 나눠 줄 총액 (규칙당 약 167만원, 종목 수로 다시 나눔). 나머지 500만원은 확장·보안 규칙이 함께 씀
+  strategies: [추세추종(예시), 과매도반등, 수급추종, 추세추종-확장, 과매도반등-확장, 수급추종-확장, 추세추종-보안, 과매도반등-보안, 수급추종-보안]   # 계좌에 적용할 규칙
   # 종목당 고정 금액 규칙: 여기 적은 규칙은 capital_krw 나누기에서 빠지고 종목마다 이 금액만큼 삽니다.
   # 기존 규칙의 아직 안 쓴 배정액은 남겨 두고, 그 위의 예수금으로만 삽니다(모자라면 '현금 부족'으로 건너뜀).
   slot_krw:
     추세추종-확장: 500000
     과매도반등-확장: 500000
     수급추종-확장: 500000
+    추세추종-보안: 500000
+    과매도반등-보안: 500000
+    수급추종-보안: 500000
   account_krw: 10000000        # 모의 계좌 총액. 리포트 수익률의 시작 금액으로 씁니다(실제 모의 계좌 금액과 같아야 함).

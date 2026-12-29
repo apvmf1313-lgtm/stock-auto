@@ -11,16 +11,24 @@ import urllib.parse
 import urllib.request
 
 
+MAX_ITEMS = 25    # 목록당 최대 줄 수. 텔레그램은 4096자를 넘는 메시지를 거부한다
+
+
+def _bullets(items: list[str]) -> str:
+    more = [f"외 {len(items) - MAX_ITEMS}건 (리포트 확인)"] if len(items) > MAX_ITEMS else []
+    return "\n - " + "\n - ".join(items[:MAX_ITEMS] + more)
+
+
 def build_message(s: dict, pages_url: str | None = None) -> str:
     lines = [f"📊 {s['as_of']} 관찰 리포트"]
     if s.get("broker"):
         b = s["broker"]
         lines.append(f"🏦 모의계좌 총평가 {b['total']:,.0f}원 ({(b['total'] / b['capital'] - 1) * 100:+.2f}%)")
     paper = s.get("paper_events") or []
-    lines.append("🧪 모의 매매: " + ("\n - " + "\n - ".join(paper) if paper else "오늘 체결·예약 없음"))
+    lines.append("🧪 모의 매매: " + (_bullets(paper) if paper else "오늘 체결·예약 없음"))
     hits = [f"{x['name']}({x['strategy']}): {x['state']}" for x in s.get("signals", []) if x["state"] != "해당없음"]
     if hits:
-        lines.append("📌 내 규칙 알림:\n - " + "\n - ".join(hits))
+        lines.append("📌 내 규칙 알림:" + _bullets(hits))
     top = [f"{c['name']} {c['met']}/{c['evaluable']}" for c in s.get("checklist", [])[:3]]
     if top:
         lines.append("체크리스트 상위: " + ", ".join(top))
