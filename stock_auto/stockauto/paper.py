@@ -45,7 +45,8 @@ def update_slot(slot: dict, px: pd.DataFrame, flows, strat: dict, cost: float) -
     bar = px.index[-1].date().isoformat()
     close = float(px["close"].iloc[-1])
     events: list[str] = []
-    if slot["last_bar"] == bar:          # 같은 날 재실행 → 아무것도 하지 않음
+    # 같은 날 재실행이거나, 시세 제공처가 최근 거래일을 빼고 준 경우(이미 처리한 날보다 과거) → 아무것도 하지 않음
+    if slot["last_bar"] is not None and bar <= slot["last_bar"]:
         return events
     tag = f"{slot['name']}({slot['strategy']})"
 
